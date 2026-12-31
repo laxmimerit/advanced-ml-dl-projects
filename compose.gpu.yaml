@@ -1,0 +1,14 @@
+# For an NVIDIA card. The app then also writes answers.
+# docker compose -f compose.yaml -f compose.gpu.yaml --profile app up --build
+services:
+  app:
+    build:
+      args:
+        TORCH: cu132
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

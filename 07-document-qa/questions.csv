@@ -1,0 +1,61 @@
+question,fact,pages,split
+How many people were in the final sample of the survey?,"12,934",81,dev
+On which day did the survey start?,October 17,5;81,dev
+What share of adults said they were at least doing okay financially in 2025?,73 percent,6;9,dev
+What share of adults were worse off than a year earlier?,28 percent,12,dev
+What share of Black adults were laid off in the past year?,13 percent,19,dev
+"Among people who changed jobs, how many said the new job is better?",60 percent|6 in 10,20,dev
+How many workers worked entirely from home?,17 percent,20,dev
+How many retirees stopped working because they wanted to do other things?,54 percent,24,dev
+How much does a typical family pay for childcare each week?,$250,28,dev
+What share of adults give unpaid care to another adult?,18 percent,30,dev
+How many people switched to a cheaper product because prices went up?,62 percent,38,dev
+How many adults skipped medical care because of the cost?,26 percent,7;44,dev
+How many adults could pay a $400 emergency expense with cash or its equivalent?,63 percent,7;49;50;51,dev
+How many people think their retirement savings are on track?,35 percent,7;53;55,dev
+What share of women are comfortable managing their own investments?,39 percent,56,dev
+How many adults do not have a bank account?,6 percent,57,dev
+"How much money lost to fraud, other than credit card fraud, was not recovered?",$56 billion,7;62,dev
+How much was the average credit card balance?,"$7,279|7,279",69,dev
+What is the median monthly rent?,"$1,200",76,dev
+How many homeowners have no homeowners insurance?,6 percent,8;78,dev
+What is the average credit score of adults in the United States?,,,dev
+What share of households own an electric car?,,,dev
+What was the unemployment rate in October 2025?,,,dev
+How much do households in Canada save each month?,,,dev
+How many adults have a pet at home?,,,dev
+How many renters had their rent payments reported to a credit bureau?,8 percent,78,dev
+How many adults said their monthly spending went up from a year earlier?,35 percent,36,dev
+What share of adults own their home?,63 percent,75,dev
+What share of adults have health insurance?,91 percent,44,dev
+What is the median monthly rent in New York City?,,,dev
+How many workers used generative AI for their job in the past month?,1 in 4|25 percent,6;17;22,test
+How many users of generative AI say that it saves them time?,81 percent,6;17,test
+How many adults under 30 live with a parent?,49 percent,6;27,test
+What share of adults had a major unexpected expense in the past year?,59 percent,7;45,test
+How many adults did not pay all of their bills in the past month?,16 percent,7;41,test
+"How many people with an income under $50,000 say that price increases are a major concern?",66 percent,12,test
+How many adults left a job voluntarily in 2025?,8 percent,19,test
+How many parents with children under six used paid childcare in the past week?,34 percent,28,test
+What is the median monthly payment for childcare?,"$1,083",28,test
+How many mothers of children under 13 were not working for pay?,37 percent,30,test
+How many self-employed adults have an income that changes from month to month?,58 percent,35,test
+How many adults struggled to pay bills because their income varied?,11 percent,35,test
+What share of adults have a tax-preferred retirement account?,61 percent,52,test
+How many people with a bank account paid an overdraft fee?,12 percent,58,test
+How many adults had fraud on their credit card?,16 percent,7;61,test
+How many adults applied for credit in 2025?,33 percent,65,test
+What share of adults have a credit card?,82 percent,67,test
+How many credit card owners carried a balance in the past year?,45 percent,67,test
+How many people agreed to have their answers matched to their credit report?,63 percent,69,test
+"How many adults used Buy Now, Pay Later?",16 percent,8;70,test
+"How many Buy Now, Pay Later users wrongly think that paying on time helps their credit score?",53 percent,72,test
+"How many Buy Now, Pay Later users bought groceries or food delivery with it?",1 in 5|20 percent,71,test
+What is the median monthly mortgage payment?,"$1,600",76,test
+How many renters fell behind on their rent?,23 percent,8;77,test
+What was the median price of a home in 2025?,,,test
+How many adults pay for a gym membership?,,,test
+What share of adults have written a will?,,,test
+What is the average interest rate on a credit card?,,,test
+How much does the average adult spend on a vacation?,,,test
+How many adults play the lottery each week?,,,test

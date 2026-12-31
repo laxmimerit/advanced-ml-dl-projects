@@ -1,0 +1,17 @@
+# Python and its packages (made again with "uv sync")
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.gradio/
+
+# Everything a notebook writes: vectors, trained models, photo albums. Run the notebooks and it is made again.
+output/
+
+# Secrets never go into a repository
+.env
+
+# Computer files
+.DS_Store
+Thumbs.db
+desktop.ini

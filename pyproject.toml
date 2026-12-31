@@ -1,0 +1,35 @@
+[project]
+name = "advanced-ml-dl-projects"
+version = "1.0.0"
+description = "Notebooks for the course Advanced Machine Learning and Deep Learning Projects"
+requires-python = "==3.14.*"
+dependencies = [
+    "torch>=2.16",
+    "torchvision",
+    "transformers>=5.27",
+    "sentence-transformers[train]>=6.3",
+    "datasets>=5.2",
+    "accelerate",
+    "scikit-learn",
+    "umap-learn",
+    "pandas",
+    "matplotlib",
+    "bm25s",
+    "qdrant-client",
+    "pypdfium2",
+    "gradio",
+    "ipykernel",
+    "ipywidgets",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cuda"
+url = "https://download.pytorch.org/whl/cu132"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cuda", marker = "sys_platform != 'darwin'" }
+torchvision = { index = "pytorch-cuda", marker = "sys_platform != 'darwin'" }
+
+[tool.uv]
+environments = ["sys_platform == 'win32'", "sys_platform == 'linux'", "sys_platform == 'darwin'"]

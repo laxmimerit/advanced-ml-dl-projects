@@ -1,0 +1,91 @@
+# Advanced Machine Learning and Deep Learning Projects
+
+The notebooks and the app of the Udemy course by Laxmi Kant (KGP Talkie). Every model in it is open and runs on your own computer.
+You need no paid API and no account.
+
+## Projects
+
+| Folder | What you build |
+|---|---|
+| `01-setup` | A check of your computer |
+| `02-embeddings` | First embeddings, a look inside the model, choosing a model |
+| `03-semantic-search` | Help-centre search: keyword, semantic, hybrid, reranking |
+| `04-message-topics` | Customer messages sorted into topics that name themselves |
+| `05-question-suggester` | An app that finds questions people have already asked |
+| `06-paper-recommender` | A recommender for research papers |
+| `07-document-qa` | Answers from a long PDF, with page numbers, and a test of those answers |
+| `08-summarization` | Summaries of US bills: key sentences and a language model, compared |
+| `09-image-search` | Photo search in six languages |
+| `10-photo-organiser` | Duplicate photos and albums that name themselves |
+| `11-plant-disease` | Plant disease classifier: no training, a small classifier, a fine-tuned vision transformer |
+| `12-train-embeddings` | Your own fine-tuned embedding model, with shorter vectors |
+| `13-visual-page-search` | Search and answers from the pictures of the pages |
+| `14-search-app` | One search app for papers, photos and a report, tested and started with Docker |
+
+## Set up on Windows
+
+1. Install [VS Code](https://code.visualstudio.com/) and [uv](https://docs.astral.sh/uv/).
+2. Put this folder on your Desktop, so its path is `Desktop\advanced-ml-dl-projects`.
+3. Open the folder in VS Code, open a terminal there and type:
+
+   ```
+   uv sync
+   ```
+
+   This brings the right Python and the exact package versions from `uv.lock`.
+4. Check your graphics card:
+
+   ```
+   uv run 01-setup/check_gpu.py
+   ```
+
+5. In VS Code, install the extensions Python and Jupyter. Open a notebook and choose the kernel `.venv`.
+
+macOS and Linux work with the same commands.
+
+## Vector database
+
+Sections 05 and 14 use [Qdrant](https://qdrant.tech/). Install Docker Desktop, then type in this folder:
+
+```
+docker compose up -d
+```
+
+The dashboard opens at `http://localhost:6333/dashboard`.
+
+## The search app
+
+First run the notebooks of section 07 and section 14, because the app uses the files they write. Then:
+
+```
+docker compose --profile app up
+```
+
+With an NVIDIA card, the app also writes answers:
+
+```
+docker compose -f compose.yaml -f compose.gpu.yaml --profile app up --build
+```
+
+The app opens at `http://localhost:7860`.
+
+## Good to know
+
+- Run the notebooks of a folder in order. The first one writes files into `output`, and the next one reads them.
+- Models and some datasets download from Hugging Face the first time.
+- An NVIDIA card is best for sections 07, 08, 11, 12 and 13. Without one, the notebooks run more slowly.
+- You can also open a notebook in [Google Colab](https://colab.research.google.com/). Only the notebook goes there, not the `data` folder or our `.py` files, so the first notebook of section 02 is the easiest one to try.
+- If a download fails with a message about `SSLKEYLOGFILE` or a certificate, your antivirus program may be reading the connection. Close the terminal, remove the variable `SSLKEYLOGFILE` from your Windows environment variables, and open a new terminal.
+
+## Data
+
+| Data | Folder | Licence |
+|---|---|---|
+| arXiv paper titles and abstracts, `data/papers.parquet` | 06, 14 | CC0 |
+| US Federal Reserve household report, `data/household-report.pdf` | 07, 13, 14 | US government work |
+| Photos from PD12M, `data/photos/` | 09, 10, 14 | public domain or CC0 |
+| [WixQA](https://huggingface.co/datasets/Wix/WixQA) | 03, 12 | MIT, downloaded |
+| Banking77 customer messages | 04 | CC BY 4.0, downloaded |
+| Quora question pairs | 05 | no licence stated on the dataset page, downloaded |
+| BillSum US bills | 08 | CC0, downloaded |
+| CCMT leaf photos, farms in Ghana (Mensah et al., University of Energy and Natural Resources) | 11 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), class names corrected, copies removed, downloaded |
