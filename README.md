@@ -1,7 +1,41 @@
-# Advanced Machine Learning and Deep Learning Projects
+<p align="center">
+  <a href="https://kgptalkie.com/advanced-ai-projects">
+    <img src="assets/banner.jpg" alt="Advanced AI Machine Learning and Deep Learning Projects" width="100%">
+  </a>
+</p>
 
-The notebooks and the app of the Udemy course by Laxmi Kant (KGP Talkie). Every model in it is open and runs on your own computer.
-You need no paid API and no account.
+<h1 align="center">Advanced AI Machine Learning and Deep Learning Projects</h1>
+
+<p align="center">
+  Notebooks, data and the final app of the KGP Talkie course by Laxmi Kant
+</p>
+
+<p align="center">
+  <a href="https://kgptalkie.com/advanced-ai-projects"><img src="https://img.shields.io/badge/Course-KGP%20Talkie-0D8A7D?style=for-the-badge" alt="Course page"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-uv-3776AB?logo=python&logoColor=white" alt="Python with uv">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/Hugging%20Face-Transformers-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face Transformers">
+  <img src="https://img.shields.io/badge/Qdrant-Vector%20Database-DC244C?logo=qdrant&logoColor=white" alt="Qdrant">
+  <img src="https://img.shields.io/badge/Gradio-App-F97316?logo=gradio&logoColor=white" alt="Gradio">
+  <img src="https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white" alt="Docker Compose">
+</p>
+
+<p align="center">
+  <a href="#projects">Projects</a> ·
+  <a href="#get-the-project">Get the project</a> ·
+  <a href="#set-up-on-windows">Set up</a> ·
+  <a href="#vector-database">Vector database</a> ·
+  <a href="#the-search-app">The search app</a> ·
+  <a href="#good-to-know">Good to know</a> ·
+  <a href="#data">Data and licences</a>
+</p>
+
+---
+
+Build search, recommendation, RAG, summarization, image and fine-tuning projects in Python, and put several of them into one app that runs with Docker. The course starts with embeddings, because every project uses them. Every model is open and runs on your own computer, so you need no paid API and no account.
 
 ## Projects
 
@@ -22,10 +56,20 @@ You need no paid API and no account.
 | `13-visual-page-search` | Search and answers from the pictures of the pages |
 | `14-search-app` | One search app for papers, photos and a report, tested and started with Docker |
 
+## Get the project
+
+Open a terminal on your Desktop and type:
+
+```
+git clone https://github.com/laxmimerit/advanced-ml-dl-projects.git
+```
+
+Without Git, choose **Code**, then **Download ZIP** on this page, unzip it on your Desktop and rename the folder to `advanced-ml-dl-projects`.
+
 ## Set up on Windows
 
 1. Install [VS Code](https://code.visualstudio.com/) and [uv](https://docs.astral.sh/uv/).
-2. Put this folder on your Desktop, so its path is `Desktop\advanced-ml-dl-projects`.
+2. Check that the project is at `Desktop\advanced-ml-dl-projects`.
 3. Open the folder in VS Code, open a terminal there and type:
 
    ```
@@ -89,3 +133,10 @@ The app opens at `http://localhost:7860`.
 | Quora question pairs | 05 | no licence stated on the dataset page, downloaded |
 | BillSum US bills | 08 | CC0, downloaded |
 | CCMT leaf photos, farms in Ghana (Mensah et al., University of Energy and Natural Resources) | 11 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), class names corrected, copies removed, downloaded |
+
+## Course and contact
+
+- Course: [kgptalkie.com/advanced-ai-projects](https://kgptalkie.com/advanced-ai-projects)
+- All courses: [kgptalkie.com/udemy-courses](https://kgptalkie.com/udemy-courses)
+- YouTube: [KGP Talkie](https://www.youtube.com/@kgptalkie)
+- A question about a lesson is best asked in the Q&A of the course. For an error in the code, open an issue here.

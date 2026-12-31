@@ -1,7 +1,7 @@
 [project]
 name = "advanced-ml-dl-projects"
 version = "1.0.0"
-description = "Notebooks for the course Advanced Machine Learning and Deep Learning Projects"
+description = "Notebooks for the course Advanced AI Machine Learning and Deep Learning Projects"
 requires-python = "==3.14.*"
 dependencies = [
     "torch>=2.16",
